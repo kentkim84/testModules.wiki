@@ -1,4 +1,4 @@
-### Characters from the idea of Seven Deadly Sins
+### Characters idea of The Seven Deadly Sins
 * Lust
 * Gluttony
 * Greed
