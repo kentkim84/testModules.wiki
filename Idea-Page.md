@@ -10,3 +10,8 @@
 ### Shooting & Melee
 * 2D Top view
 * 3D 1st and 3rd person view
+
+### Interactive Holograms
+
+### Augmented Reality with 3D modeling
+* Using camera to display 3D modeling 
