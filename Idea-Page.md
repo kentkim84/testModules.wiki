@@ -15,3 +15,9 @@
 
 ### Augmented Reality with 3D modeling
 * Using camera to display 3D modeling 
+
+### Pattern matching programme
+* Definition
+* Recognition
+* Requirements
+* Limitations
