@@ -30,4 +30,4 @@
    - Recognition: Define what the resource is.
    - Preparation: Serialisation/Translation for the resource.
 2. Implementation: Apply the pattern matching algorithm.
-3. Maintenance: Testing, QA, Optimisation.
+3. Maintenance: Testing, QA, Optimisation(p2p or blockchain).
