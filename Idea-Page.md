@@ -17,7 +17,7 @@
 * Using camera to display 3D modeling 
 
 ## Pattern matching application
-* Definition: Patterns could represent the relations and meanings.
+* Definition: A form of sequences or structures that happens or done.
 * Purpose: Finding patterns from the given resources could lead to predict future events.
 * Requirements
 * Limitations
