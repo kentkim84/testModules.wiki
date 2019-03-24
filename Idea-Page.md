@@ -17,8 +17,8 @@
 * Using camera to display 3D modeling 
 
 ## Pattern matching application
-* Definition
-* Recognition
+* Definition: Patterns could represent the relations 
+* Purpose: Finding patterns from the given resources could lead to predict future events.
 * Requirements
 * Limitations
 
