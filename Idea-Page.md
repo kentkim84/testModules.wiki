@@ -22,6 +22,9 @@
 * Purpose: Finding patterns from the given resources could lead to predict future events.
 * Requirements
 * Limitations
+  - Processing many resources requires more time and processing power (cpu, memory, etc...)
+    - How to reduce it? (GPU ??)
+  - CPU and Memory are limited.
 
 ### Procedure
 1. Analysis
