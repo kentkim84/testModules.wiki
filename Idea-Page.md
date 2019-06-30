@@ -31,3 +31,18 @@
    - Preparation: Serialisation/Translation for the resource.
 2. Implementation: Apply the pattern matching algorithm.
 3. Maintenance: Testing, QA, Optimisation(p2p or blockchain).
+
+
+## Untitle
+### An algorithm replicates the processes of human cognition.
+* Distributed Process Units
+  - Unconscious Process Unit
+  - semi-conscious Process Unit
+  - Conscious Process Unit
+* Central Process Unit
+* Cognitive Process Unit
+  - Vision
+  - Hearing
+  - Smell
+  - Taste
+  - Touch
